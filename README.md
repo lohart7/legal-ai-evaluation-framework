@@ -33,11 +33,11 @@ A single mistaken premise can affect several sentences. Record all affected crit
 
 Use the [severity guide and examples](severity.md) to classify each distinct error in the context of the assignment.
 
-## Client readiness
+## Quality score and client readiness
 
-Client readiness is the sole pass/fail decision. **Every AI recommendation to accept requires human review**, even when the model finds no errors. Delivery stays on hold until a human approves that version. A major error automatically fails the gate.
+**Every score of 1 or 5 requires human review.** A reviewer must confirm a 1 before the work is redone and a 5 before the draft is accepted. Scores 2 and 3 call for revision. A 4 calls for polish. Only a confirmed 5 passes client readiness.
 
-See the [workflow and remediation guide](readiness.md) for how to handle a draft that needs work.
+[See the scoring table and workflow](readiness.md)
 
 ## Case 001 · When a major error determines the outcome
 

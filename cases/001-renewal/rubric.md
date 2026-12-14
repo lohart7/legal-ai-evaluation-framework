@@ -51,13 +51,12 @@ Effect on the main task:
 Suggested correction:
 
 Decisive finding, if any:
-AI recommendation, if applicable: Ready / Needs work
-  Ready → Hold for mandatory human review. Leave the result pending.
-  Needs work or any major error → Fail. Select remediation.
-Human reviewer and draft version reviewed:
-Human decision, when reviewed: Approve → Accept / Return → Fail
-If failed, select one action: Polish / Revise / Redo
-Reason for withholding delivery:
+Quality score and rationale:
+  1 or 5 → Hold for mandatory human review before Redo or Accept.
+  2 or 3 → Revise. 4 → Polish.
+For every 1 or 5, record reviewer, version, decision and rationale:
+If disputed, preserve this score and reassess.
+Only a confirmed 5 passes. For all other drafts:
 What can stay, and what must change before reassessment?
 ~~~
 

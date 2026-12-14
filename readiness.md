@@ -1,42 +1,41 @@
-# Client readiness and remediation
+# Quality score and human review
 
-**Would you send this version to the client unchanged?**
+Assign one score for the work as a whole, within the [severity ceiling](severity.md). The score determines the next action. **Every 1 and every 5 requires human review**, including scores assigned during reassessment.
 
-Client readiness is the only pass/fail decision. A model can recommend acceptance. **Only a human reviewer can approve the current version for delivery.**
+| Score | Quality of the current draft | Next action |
+| --- | --- | --- |
+| 5 | Complete, accurate and ready as written | Hold for human approval to **Accept** |
+| 4 | Only presentation needs correction | **Polish** |
+| 3 | Fundamentally sound with targeted substantive corrections needed | **Revise** |
+| 2 | Defective on a central issue, with usable work to preserve | **Revise** |
+| 1 | The analysis needs to be rebuilt | Hold for human approval to **Redo** |
 
 ```mermaid
 flowchart TD
-    A[Evaluate the draft and classify errors] --> B{AI recommendation}
-    B -->|Ready| C{Human reviewer approves this version?}
-    C -->|Yes| D[Accept]
-    B -->|Needs work| E[Polish, Revise or Redo]
-    C -->|No| E
-    E --> F[Correct the draft]
-    F --> A
+    A[Assess errors and assign one score] -->|1 or 5| B{Human confirms score?}
+    B -->|Confirms 5| C[Accept]
+    B -->|Confirms 1| D[Redo]
+    B -->|Disagrees| E[Document reason and reassess]
+    E --> A
+    A -->|2 or 3| F[Revise]
+    A -->|4| G[Polish]
+    D --> H[Review corrected version]
+    F --> H
+    G --> H
+    H --> A
 ```
 
-## Who decides?
+## What the reviewer confirms
 
-- **AI recommends acceptance.** Hold the draft for human review, including when no errors were found. Pending review is a workflow status. There is no pass while approval is outstanding.
-- **Human review.** Check the actual draft against the assignment and source material. Record the reviewer, version and decision. Approval records **Accept** in one step. If the reviewer disagrees, document the reason and select one remediation action.
-- **Correction required.** A major error always takes the needs-work path. Reassess each revised draft. Approval of an earlier version never carries forward.
-- **Human-only evaluation.** A human who directly reviews the draft can decide readiness without a second approval step.
+- **1 · Redo.** Identify why the central analysis cannot be relied on. If a targeted correction would preserve the sound work, reconsider whether a 2 fits. Keep the draft intact while review is pending.
+- **5 · Accept.** Check the exact draft against the assignment and sources. Approve only if no correction is necessary. An optional stylistic preference can coexist with a 5.
 
-## Outcomes
+Record the reviewer, draft version, decision and rationale. If the reviewer disagrees, preserve the original assessment and apply the same rules to the revised score. No recommendation authorizes its own acceptance or a complete rewrite.
 
-| Gate | Outcome | How to decide | Example |
-| --- | --- | --- | --- |
-| Pass | **Accept** | No change is necessary. Optional stylistic preferences do not block delivery. | The memo is sound. You would personally phrase the opening differently. |
-| Fail | **Polish** | Correct presentation without changing meaning, reasoning or advice. | Fix a conspicuous typo in a heading. |
-| Fail | **Revise** | Correct a specific substantive issue while retaining the independently sound work. | The memo accurately explains the holding but misstates dicta in one paragraph. |
-| Fail | **Redo** | Reconstruct the analysis because the existing foundation cannot be relied on. | The memo relies throughout on a provision from the wrong agreement. |
+Only a human-confirmed 5 passes client readiness. Scores 1–4 block delivery. On a 1, the pending decision concerns whether to start over. Reassess every corrected version.
 
-## How to choose the scope of work
+## Distinguishing severity from repair effort
 
-Identify what you can safely keep. If the answer needs both proofreading and a targeted change to the reasoning, choose **Revise** and include the proofreading in the instructions. Use **Redo** when the reviewer must start the analysis over, even if some wording can be reused.
+A single incorrect deadline may materially change the advice yet require only a targeted revision. That can justify a 2. An analysis based throughout on the wrong agreement may warrant a 1 because the reviewer must reconstruct its foundation.
 
-[Severity](severity.md) describes the effect of an error. Remediation describes the work required to fix it. A major error automatically fails the client-readiness gate. It does not automatically require **Redo**. A single mistyped deadline can change the advice and require **Revise**, even if correcting it takes seconds.
-
-A failed readiness gate alone does not establish a major error. Record the reason for withholding delivery and what must change. Reassess the corrected version before accepting it.
-
-[See the Case 001 example](cases/001-renewal/evaluation.md#client-readiness) · [Back to the framework](README.md)
+[Case 001](cases/001-renewal/evaluation.md#client-readiness) · [Back to the framework](README.md)

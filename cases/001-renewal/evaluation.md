@@ -40,7 +40,7 @@ B, C, F and G trace back to one timing error. The overall decision follows the [
 
 ## Client readiness
 
-**Proposed remediation: Revise**
+**Proposed score: 2/5 · Revise**
 
 The client could miss the deadline by following the email. Keep the date, the courier requirement and the explanation of email copies. Correct the interpretation of the amendment, reverse the recommendation to wait and explain how to confirm timely receipt.
 
