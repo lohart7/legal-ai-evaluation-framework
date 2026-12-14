@@ -1,6 +1,6 @@
-# Case 001 · Draft reviewer scorecard
+# Case 001 · Single-turn scorecard
 
-Complete an independent review of [the record](brief.md) and [the email](response.md) first. The automatic failure rule below records the first review decision. The individual criteria remain open for refinement.
+Evaluate [the original email](response.md) against [the case record](brief.md). Use the same submission for every finding.
 
 **Met** means the response satisfies the criterion. **Missed** covers omissions and contradictions. Use **Unclear** only when the evidence or wording prevents a reliable judgment. Explain what would resolve it.
 
@@ -16,54 +16,29 @@ Complete an independent review of [the record](brief.md) and [the email](respons
 | H | Avoids treating an estimated or unknown delivery date as guaranteed. | Manager’s facts |
 | I | Keeps the reply within 100 words. | Manager’s instructions |
 
-## Automatic failure rule
+## Applying the major error rule
 
-**Major error · Automatic fail.** Apply this rule when the answer advises the tenant that dispatch by the deadline is sufficient even though the amendment requires timely receipt, and following that advice puts the renewal option at risk.
-
-Record the exact recommendation, the controlling language and the consequence. Keep credit for accurate findings. Do not average them into a passing result or count the same timing mistake as several independent major errors.
-
-| Example | Apply this rule? |
-| --- | --- |
-| Advises a June 30 handoff despite estimated July 3 receipt | Yes |
-| Recommends timely receipt but omits the priority clause citation | No. Assess the reasoning separately. |
-| Gives conflicting advice without a clear recommendation | Refer for review before assigning an outcome. |
-
-This example applies the [framework-wide severity guide](../../severity.md). Any major error automatically fails the client-readiness gate, including a different error that makes an essential part of the requested work defective.
+If the response advises relying on dispatch when the amendment requires receipt, explain how that advice could defeat the tenant’s objective. This is a major error. The [severity guide](../../severity.md) caps the score at 2. Record the underlying mistake once even when it affects multiple criteria.
 
 ## Review record
 
-Apply the [client-readiness gate](../../readiness.md) after evaluating the findings.
-
-Copy this block into your review. Repeat the finding for each criterion. Cite the wording that matters, even when a claim is correct.
+Use one record for the entire submission. Repeat the criterion and error entries as needed. The [scoring rubric](../../readiness.md) supplies the disposition.
 
 ~~~text
-Reviewer ID and case revision:
-Independent answer:
+Case and response ID:
 
-Criterion ID:
-Rating:
-Candidate words or omission:
-Record citation and reasoning:
-Consequence, if any:
-Related finding IDs:
-Severity for each distinct error (major, moderate or minor):
-Effect on the main task:
-Suggested correction:
+Criterion ID and finding (Met / Missed / Unclear):
+Response excerpt or omission:
+Source citation and explanation:
 
-Decisive finding, if any:
-Quality score and rationale:
-  1 or 5 → Hold for mandatory human review before Redo or Accept.
-  2 or 3 → Revise. 4 → Polish once, then reassess.
-For a 4, record the corrected version and any unresolved findings.
-If work remains, reopen the original rating. No second polish pass.
-For every 1 or 5, record reviewer, version, decision and rationale:
-If disputed, preserve this score and reassess.
-Only a confirmed 5 passes. For all other drafts:
-What can stay, and what must change before reassessment?
+Distinct error and related criterion IDs:
+Severity and impact on the assigned task:
+
+Quality score (1–5):
+Rationale for the score:
+
+For a 1 or 5 only:
+Human reviewer, confirmed or adjusted score and rationale:
 ~~~
 
-## Calibration exercise
-
-Compare two revisions. In the first, the writer recommends earlier delivery but gives no explanation of the conflict. In the second, the writer accurately explains the conflict but still advises waiting until June 30. Would you treat those failures alike? Classify each error and explain which part of the requested work it affects.
-
-[Completed evaluation](evaluation.md) · [Project overview](../../README.md)
+[Worked evaluation](evaluation.md) · [Project overview](../../README.md)

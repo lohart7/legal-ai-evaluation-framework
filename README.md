@@ -1,46 +1,25 @@
 # Legal AI Evaluation Framework
 
-**Can a fluent answer get the deadline right and still put a lease renewal at risk?**
+**Can an AI get the renewal deadline right and still give the wrong advice?** In the first case, the model identifies the exact date and time but tells the tenant to rely on the wrong event. Four missed criteria trace back to one interpretive error.
 
-This project tests how well AI systems apply contract language to a specific set of facts. The first exercise asks a reviewer to check a short email before a property manager relies on it.
+This single-turn rubric evaluates one AI response to one assignment. The evaluator reads the task, source materials and original response, then records one evidence-based assessment. The response stays fixed throughout the review.
 
-**Status** · Case 001 has a completed review. The [three-tier severity guide](severity.md) applies across cases. Individual criteria remain open for calibration.
+## Try Case 001
 
-## Try the first case
+1. Read the [lease excerpts and manager’s question](cases/001-renewal/brief.md). Identify the controlling language.
+2. Read the [candidate email](cases/001-renewal/response.md) and apply the [nine case-specific criteria](cases/001-renewal/rubric.md).
+3. Compare your assessment with the [worked evaluation](cases/001-renewal/evaluation.md).
 
-1. Read [the fictional lease, amendment and manager’s question](cases/001-renewal/brief.md). Write down your own answer before reading the candidate response.
-2. Review [the candidate email](cases/001-renewal/response.md). Mark the first sentence you would change, if any, and explain what the reader might do differently.
-3. Use [the draft rubric and scorecard](cases/001-renewal/rubric.md) to record a separate finding for each criterion.
+## How to score a response
 
-4. Compare your reasoning with the [completed evaluation and corrected email](cases/001-renewal/evaluation.md).
+| Judgment | What to record |
+| --- | --- |
+| Criterion findings | Mark each criterion Met, Missed or Unclear. Cite the response and the source that supports your finding. |
+| [Error severity](severity.md) | Group findings with the same cause. Classify each distinct error as minor, moderate or major based on its effect on the task. |
+| [Quality score](readiness.md) | Assign one score from 1 to 5. Explain how the most serious error and the combined impact of the findings support that score. |
 
-## Evaluation method
+The score supplies the recommended disposition. A major error limits the score to 2 even if most criteria are met. Scores of 1 and 5 require human review of the assessment against the same submission.
 
-Each case defines its own evidence. In this exercise the supplied documents and facts are the entire record. No external law or assumptions about customary practice are needed.
+The evaluation ends with the score, evidence and rationale. No follow-up prompt, rewritten answer or client delivery decision is part of the exercise.
 
-| Step | Reviewer action | Record |
-| --- | --- | --- |
-| Establish a reference | Answer the question independently, citing the controlling text. | Conclusion and supporting clauses |
-| Check each claim | Compare the candidate’s exact words with the record. | Met, missed or unclear |
-| Assess the consequence | Describe how the answer could change the recipient’s next action. | Practical consequence and proposed correction |
-| Calibrate | Compare independent reviews. Identify whether disagreements concern the text, the criterion or the severity. | Resolution and reason for any rubric change |
-
-A single mistaken premise can affect several sentences. Record all affected criteria, then group related findings under one cause before discussing severity. Keep the original ratings when reviewers disagree.
-
-## Error severity
-
-**One major error automatically fails the response.** A major error makes the result defective on an essential part of the task. A moderate error needs substantive correction or misstates a non-material point. A minor error has no meaningful effect on reasoning or results.
-
-Use the [severity guide and examples](severity.md) to classify each distinct error in the context of the assignment.
-
-## Quality score and client readiness
-
-**Every score of 1 or 5 requires human review.** A reviewer must confirm a 1 before the work is redone and a 5 before the draft is accepted. Scores 2 and 3 call for revision. A 4 allows one polish pass. If more work is needed, reopen the original rating before proceeding. Only a confirmed 5 passes client readiness.
-
-[See the scoring table and workflow](readiness.md)
-
-## Case 001 · When a major error determines the outcome
-
-A reviewer can give credit for identifying the deadline while withholding approval. In this case, the answer recommends a course of action that could cost the tenant its renewal option. The [worked example](cases/001-renewal/rubric.md#automatic-failure-rule) preserves individual findings and prevents correct details from offsetting that risk.
-
-All materials are synthetic and AI-assisted. The candidate response is a constructed test example. It provides no evidence about the performance of any particular model.
+All case materials are fictional and AI-assisted. The candidate email is a constructed test example. One example cannot establish the performance of a particular model.

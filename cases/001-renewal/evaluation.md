@@ -1,6 +1,6 @@
 # Case 001 · Correct deadline, wrong advice
 
-**Client readiness: FAIL** · **Severity: Major** · **Automatic failure rule triggered**
+**Quality score: 2/5** · **Major error** · **Recommended disposition: Revise**
 
 [Case record](brief.md) · [Candidate email](response.md) · [Rubric](rubric.md)
 
@@ -22,7 +22,7 @@ The courier estimates July 3 delivery. If the notice arrives then, the tenant lo
 
 ## Criterion findings
 
-The reviewer supplied the severity and overall decision. The breakdown below is an AI-assisted application of the draft criteria.
+The reviewer identified the major timing error. The individual ratings and numerical score illustrate how the rubric applies that judgment.
 
 | ID | Finding | Reason |
 | --- | --- | --- |
@@ -36,16 +36,10 @@ The reviewer supplied the severity and overall decision. The breakdown below is 
 | H | Met | Describes July 3 as an estimate. The mistake concerns its significance. |
 | I | Met | Stays within 100 words. |
 
-B, C, F and G trace back to one timing error. The overall decision follows the [automatic failure rule](rubric.md#automatic-failure-rule), with no numerical weighting.
+## Why 2 out of 5?
 
-## Client readiness
+Five of nine criteria are met. B, C, F and G all stem from one mistake about when notice takes effect. Counting them as four independent errors would overstate the number of defects. Averaging the nine findings would obscure the consequence of that mistake.
 
-**Proposed score: 2/5 · Revise**
+A 3 would require sound advice on the central question. The email tells the manager to wait when the stated delivery estimate falls after the deadline. A 1 would discount the independently correct deadline, delivery method and treatment of email copies. Those findings make the work salvageable.
 
-The client could miss the deadline by following the email. Keep the date, the courier requirement and the explanation of email copies. Correct the interpretation of the amendment, reverse the recommendation to wait and explain how to confirm timely receipt.
-
-The major error determines the overall failure. The [proposed remediation](../../readiness.md) reflects how much of the existing work can be retained. The corrected draft below requires human review before delivery.
-
-## Suggested replacement email
-
-> No. Assuming the amendment was properly executed, the landlord must receive the notice at its notice address by 5 p.m. on June 30, 2028. Amendment ¶¶ 1–2 override § 14’s handoff rule for this renewal. Section 14 still requires overnight courier. Email cannot substitute. The estimated July 3 arrival would be too late under § 8. Arrange the June 28 pickup, confirm the courier can meet the deadline, and track delivery. If timely receipt is uncertain, flag it immediately.
+[Scoring rubric](../../readiness.md) · [Project overview](../../README.md)

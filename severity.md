@@ -1,6 +1,6 @@
 # Error severity
 
-**One major error automatically fails the client-readiness gate.** Preserve credit for correct work in the individual findings. Correct findings cannot offset a major error.
+**A major error limits the quality score to 2 out of 5.** Preserve credit for correct work in the individual findings. Correct findings cannot offset a major error.
 
 ## Start with the assignment
 
@@ -19,7 +19,7 @@ Use the highest severity to cap the [quality score](readiness.md). A major error
 Suppose a fictional opinion holds that a notice arrived late. In dicta, the court questions whether email would have sufficed. A model correctly explains the late arrival but says the court endorsed email.
 
 - **Summarize why the court ruled against the sender.** The explanation of the holding is sound. The inaccurate aside needs substantive correction. **Moderate.**
-- **Explain what the court said about email and distinguish it from the holding.** The response reverses the very point the user asked about. **Major · automatic failure.**
+- **Explain what the court said about email and distinguish it from the holding.** The response reverses the very point the user asked about. **Major · maximum score 2.**
 
 The same test applies to typos. A misspelled heading can be minor. A mistyped deadline in an answer about when to act can be major.
 
