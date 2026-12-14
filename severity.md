@@ -12,7 +12,7 @@ Before rating an error, identify what the user needed the answer to accomplish. 
 | **Moderate** | The main result remains sound, but the response needs substantive correction or gets a non-material point wrong. | Asked to explain a case’s holding, the model states the holding correctly but mischaracterizes dicta in a supporting paragraph. |
 | **Minor** | The issue is cosmetic, stylistic or otherwise inconsequential to the reasoning and result. | A heading contains a spelling error that leaves the meaning clear. |
 
-Moderate and minor findings do not individually trigger automatic failure. No numerical weights or cumulative failure threshold have been set.
+Moderate and minor findings do not individually trigger automatic failure. Use the [client-readiness gate](readiness.md) to decide whether the current version can be delivered. No numerical weights or cumulative failure threshold have been set.
 
 ## Same mistake, different assignment
 

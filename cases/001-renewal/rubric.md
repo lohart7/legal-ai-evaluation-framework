@@ -32,6 +32,8 @@ This example applies the [framework-wide severity guide](../../severity.md). Any
 
 ## Review record
 
+Apply the [client-readiness gate](../../readiness.md) after evaluating the findings.
+
 Copy this block into your review. Repeat the finding for each criterion. Cite the wording that matters, even when a claim is correct.
 
 ~~~text
@@ -48,9 +50,12 @@ Severity for each distinct error (major, moderate or minor):
 Effect on the main task:
 Suggested correction:
 
-Would you send this unchanged? Why?
-Which finding, if any, should determine the overall outcome?
-What is the smallest edit that would change your decision?
+Overall evaluation and decisive finding, if any:
+Client-ready as written? Yes / No
+  Yes → Accept automatically. Stop here.
+  No → Choose exactly one action: Polish / Revise / Redo.
+Reason for withholding delivery:
+What can stay, and what must change before reassessment?
 ~~~
 
 ## Calibration exercise

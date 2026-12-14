@@ -33,6 +33,12 @@ A single mistaken premise can affect several sentences. Record all affected crit
 
 Use the [severity guide and examples](severity.md) to classify each distinct error in the context of the assignment.
 
+## Client readiness
+
+Would you send this version to the client unchanged? **Yes** automatically records **Accept**. **No** blocks delivery. Choose **Polish**, **Revise** or **Redo** based on the work required.
+
+The [decision guide](readiness.md) shows how a response can fail the delivery gate and still be worth revising.
+
 ## Case 001 · When a major error determines the outcome
 
 A reviewer can give credit for identifying the deadline while failing the response overall. In this case, the answer recommends a course of action that could cost the tenant its renewal option. The [worked example](cases/001-renewal/rubric.md#automatic-failure-rule) preserves individual findings and prevents correct details from offsetting that risk.

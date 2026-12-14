@@ -38,6 +38,14 @@ The reviewer supplied the severity and overall decision. The breakdown below is 
 
 B, C, F and G trace back to one timing error. The overall decision follows the [automatic failure rule](rubric.md#automatic-failure-rule), with no numerical weighting.
 
+## Client readiness
+
+**Gate: Fail** · **Proposed remediation: Revise**
+
+The client could miss the deadline by following the email. Keep the date, the courier requirement and the explanation of email copies. Correct the interpretation of the amendment, reverse the recommendation to wait and explain how to confirm timely receipt.
+
+The major error determines the overall failure. The [proposed remediation](../../readiness.md) reflects how much of the existing work can be retained. The corrected draft below still needs review.
+
 ## Suggested replacement email
 
 > No. Assuming the amendment was properly executed, the landlord must receive the notice at its notice address by 5 p.m. on June 30, 2028. Amendment ¶¶ 1–2 override § 14’s handoff rule for this renewal. Section 14 still requires overnight courier. Email cannot substitute. The estimated July 3 arrival would be too late under § 8. Arrange the June 28 pickup, confirm the courier can meet the deadline, and track delivery. If timely receipt is uncertain, flag it immediately.
