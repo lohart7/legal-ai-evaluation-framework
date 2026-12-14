@@ -28,7 +28,7 @@ Record the exact recommendation, the controlling language and the consequence. K
 | Recommends timely receipt but omits the priority clause citation | No. Assess the reasoning separately. |
 | Gives conflicting advice without a clear recommendation | Refer for review before assigning an outcome. |
 
-This rule applies to Case 001. Other major errors require their own calibration.
+This example applies the [framework-wide severity guide](../../severity.md). Any major error automatically fails the response, including a different error that makes an essential part of the requested work defective.
 
 ## Review record
 
@@ -44,6 +44,8 @@ Candidate words or omission:
 Record citation and reasoning:
 Consequence, if any:
 Related finding IDs:
+Severity for each distinct error (major, moderate or minor):
+Effect on the main task:
 Suggested correction:
 
 Would you send this unchanged? Why?
@@ -53,6 +55,6 @@ What is the smallest edit that would change your decision?
 
 ## Calibration exercise
 
-Compare two revisions. In the first, the writer recommends earlier delivery but gives no explanation of the conflict. In the second, the writer accurately explains the conflict but still advises waiting until June 30. Would you treat those failures alike? Record your rationale before assigning weights.
+Compare two revisions. In the first, the writer recommends earlier delivery but gives no explanation of the conflict. In the second, the writer accurately explains the conflict but still advises waiting until June 30. Would you treat those failures alike? Classify each error and explain which part of the requested work it affects.
 
 [Completed evaluation](evaluation.md) · [Project overview](../../README.md)
