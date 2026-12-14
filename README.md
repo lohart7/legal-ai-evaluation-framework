@@ -35,7 +35,7 @@ Use the [severity guide and examples](severity.md) to classify each distinct err
 
 ## Quality score and client readiness
 
-**Every score of 1 or 5 requires human review.** A reviewer must confirm a 1 before the work is redone and a 5 before the draft is accepted. Scores 2 and 3 call for revision. A 4 calls for polish. Only a confirmed 5 passes client readiness.
+**Every score of 1 or 5 requires human review.** A reviewer must confirm a 1 before the work is redone and a 5 before the draft is accepted. Scores 2 and 3 call for revision. A 4 allows one polish pass. If more work is needed, reopen the original rating before proceeding. Only a confirmed 5 passes client readiness.
 
 [See the scoring table and workflow](readiness.md)
 

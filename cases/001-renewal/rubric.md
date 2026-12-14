@@ -53,7 +53,9 @@ Suggested correction:
 Decisive finding, if any:
 Quality score and rationale:
   1 or 5 → Hold for mandatory human review before Redo or Accept.
-  2 or 3 → Revise. 4 → Polish.
+  2 or 3 → Revise. 4 → Polish once, then reassess.
+For a 4, record the corrected version and any unresolved findings.
+If work remains, reopen the original rating. No second polish pass.
 For every 1 or 5, record reviewer, version, decision and rationale:
 If disputed, preserve this score and reassess.
 Only a confirmed 5 passes. For all other drafts:

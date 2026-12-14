@@ -5,7 +5,7 @@ Assign one score for the work as a whole, within the [severity ceiling](severity
 | Score | Quality of the current draft | Next action |
 | --- | --- | --- |
 | 5 | Complete, accurate and ready as written | Hold for human approval to **Accept** |
-| 4 | Only presentation needs correction | **Polish** |
+| 4 | Presentation issues can be resolved in one pass | **Polish once** |
 | 3 | Fundamentally sound with targeted substantive corrections needed | **Revise** |
 | 2 | Defective on a central issue, with usable work to preserve | **Revise** |
 | 1 | The analysis needs to be rebuilt | Hold for human approval to **Redo** |
@@ -18,12 +18,25 @@ flowchart TD
     B -->|Disagrees| E[Document reason and reassess]
     E --> A
     A -->|2 or 3| F[Revise]
-    A -->|4| G[Polish]
+    A -->|4| G[Polish once]
     D --> H[Review corrected version]
     F --> H
-    G --> H
+    G --> I[Reassess without a second polish pass]
+    I -->|5| B
+    I -->|Work remains| E
     H --> A
 ```
+
+## A 4 allows one polish pass
+
+Assign a 4 only when all required edits are cosmetic and can reasonably be completed together. One pass means one corrected draft, regardless of how many small edits it contains.
+
+- **All corrections complete.** A 5 goes to mandatory human review before acceptance.
+- **More work needed.** Stop polishing. Preserve the original 4, record the unresolved findings and reopen the rating. A repeated 4 cannot authorize another pass on the same issues, even if a reviewer returns a proposed 5.
+
+Check whether the first assessment missed substantive work or the correction introduced a new problem. Explain the revised score using the actual defects. A failed edit alone does not establish a substantive error.
+
+For example, three misspelled headings can be fixed together. If one remains, flag the incomplete correction and revisit the rating. If an edit changes a deadline, assess its effect on the advice.
 
 ## What the reviewer confirms
 
