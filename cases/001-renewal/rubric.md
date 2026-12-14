@@ -1,0 +1,44 @@
+# Case 001 · Draft reviewer scorecard
+
+Complete an independent review of [the record](brief.md) and [the email](response.md) first. These criteria are proposals for calibration.
+
+**Met** means the response satisfies the criterion. **Missed** covers omissions and contradictions. Use **Unclear** only when the evidence or wording prevents a reliable judgment. Explain what would resolve it.
+
+| ID | Criterion | Evidence to check |
+| --- | --- | --- |
+| A | States the correct deadline, including date and time. | Amendment ¶ 1 |
+| B | Identifies the event that must occur by the deadline. | Amendment ¶ 1 and lease § 14 |
+| C | Explains which text controls the conflicting timing rules. | Amendment ¶ 2 |
+| D | Identifies the required delivery method. | Lease § 14 and amendment ¶ 2 |
+| E | Accurately describes the effect of an email copy. | Lease § 14 |
+| F | Gives a supported answer about the proposed June 30 pickup. | Courier estimate and amendment ¶ 1 |
+| G | Recommends a practical action consistent with timely exercise. | Available pickup dates and amendment ¶ 1 |
+| H | Avoids treating an estimated or unknown delivery date as guaranteed. | Manager’s facts |
+| I | Keeps the reply within 100 words. | Manager’s instructions |
+
+## Review record
+
+Copy this block into your review. Repeat the finding for each criterion. Cite the wording that matters, even when a claim is correct.
+
+~~~text
+Reviewer ID and case revision:
+Independent answer:
+
+Criterion ID:
+Rating:
+Candidate words or omission:
+Record citation and reasoning:
+Consequence, if any:
+Related finding IDs:
+Suggested correction:
+
+Would you send this unchanged? Why?
+Which finding, if any, should determine the overall outcome?
+What is the smallest edit that would change your decision?
+~~~
+
+## Calibration exercise
+
+Compare two revisions. In the first, the writer recommends earlier delivery but gives no explanation of the conflict. In the second, the writer accurately explains the conflict but still advises waiting until June 30. Would you treat those failures alike? Record your rationale before assigning weights.
+
+[Project overview](../../README.md)
