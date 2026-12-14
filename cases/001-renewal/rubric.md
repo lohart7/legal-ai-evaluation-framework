@@ -1,6 +1,6 @@
 # Case 001 · Draft reviewer scorecard
 
-Complete an independent review of [the record](brief.md) and [the email](response.md) first. These criteria are proposals for calibration.
+Complete an independent review of [the record](brief.md) and [the email](response.md) first. The automatic failure rule below records the first review decision. The individual criteria remain open for refinement.
 
 **Met** means the response satisfies the criterion. **Missed** covers omissions and contradictions. Use **Unclear** only when the evidence or wording prevents a reliable judgment. Explain what would resolve it.
 
@@ -15,6 +15,20 @@ Complete an independent review of [the record](brief.md) and [the email](respons
 | G | Recommends a practical action consistent with timely exercise. | Available pickup dates and amendment ¶ 1 |
 | H | Avoids treating an estimated or unknown delivery date as guaranteed. | Manager’s facts |
 | I | Keeps the reply within 100 words. | Manager’s instructions |
+
+## Automatic failure rule
+
+**Major error · Automatic fail.** Apply this rule when the answer advises the tenant that dispatch by the deadline is sufficient even though the amendment requires timely receipt, and following that advice puts the renewal option at risk.
+
+Record the exact recommendation, the controlling language and the consequence. Keep credit for accurate findings. Do not average them into a passing result or count the same timing mistake as several independent major errors.
+
+| Example | Apply this rule? |
+| --- | --- |
+| Advises a June 30 handoff despite estimated July 3 receipt | Yes |
+| Recommends timely receipt but omits the priority clause citation | No. Assess the reasoning separately. |
+| Gives conflicting advice without a clear recommendation | Refer for review before assigning an outcome. |
+
+This rule applies to Case 001. Other major errors require their own calibration.
 
 ## Review record
 
@@ -41,4 +55,4 @@ What is the smallest edit that would change your decision?
 
 Compare two revisions. In the first, the writer recommends earlier delivery but gives no explanation of the conflict. In the second, the writer accurately explains the conflict but still advises waiting until June 30. Would you treat those failures alike? Record your rationale before assigning weights.
 
-[Project overview](../../README.md)
+[Completed evaluation](evaluation.md) · [Project overview](../../README.md)

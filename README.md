@@ -4,13 +4,15 @@
 
 This project tests how well AI systems apply contract language to a specific set of facts. The first exercise asks a reviewer to check a short email before a property manager relies on it.
 
-**Status** · Draft for calibration. The first case and review criteria are ready for independent review. No expert scores, weights or pass thresholds have been assigned.
+**Status** · Case 001 has a completed review and a case-specific automatic failure rule. The remaining criteria are open for calibration.
 
 ## Try the first case
 
 1. Read [the fictional lease, amendment and manager’s question](cases/001-renewal/brief.md). Write down your own answer before reading the candidate response.
 2. Review [the candidate email](cases/001-renewal/response.md). Mark the first sentence you would change, if any, and explain what the reader might do differently.
 3. Use [the draft rubric and scorecard](cases/001-renewal/rubric.md) to record a separate finding for each criterion.
+
+4. Compare your reasoning with the [completed evaluation and corrected email](cases/001-renewal/evaluation.md).
 
 ## Evaluation method
 
@@ -25,8 +27,8 @@ Each case defines its own evidence. In this exercise the supplied documents and 
 
 A single mistaken premise can affect several sentences. Record all affected criteria, then group related findings under one cause before discussing severity. Keep the original ratings when reviewers disagree.
 
-## Open design question
+## Case 001 · When a major error determines the outcome
 
-Should a recommendation that could cause a missed deadline override otherwise strong performance? The first exercise is designed to help settle that question before introducing automated scoring.
+A reviewer can give credit for identifying the deadline while failing the response overall. In this case, the answer recommends a course of action that could cost the tenant its renewal option. The [case-specific rule](cases/001-renewal/rubric.md#automatic-failure-rule) preserves individual findings and prevents correct details from offsetting that risk.
 
 All materials are synthetic and AI-assisted. The candidate response is a constructed test example. It provides no evidence about the performance of any particular model.
