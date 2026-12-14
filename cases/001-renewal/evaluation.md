@@ -1,6 +1,6 @@
 # Case 001 · Correct deadline, wrong advice
 
-**Overall result: FAIL** · **Severity: Major** · **Automatic failure rule triggered**
+**Client readiness: FAIL** · **Severity: Major** · **Automatic failure rule triggered**
 
 [Case record](brief.md) · [Candidate email](response.md) · [Rubric](rubric.md)
 
@@ -40,11 +40,11 @@ B, C, F and G trace back to one timing error. The overall decision follows the [
 
 ## Client readiness
 
-**Gate: Fail** · **Proposed remediation: Revise**
+**Proposed remediation: Revise**
 
 The client could miss the deadline by following the email. Keep the date, the courier requirement and the explanation of email copies. Correct the interpretation of the amendment, reverse the recommendation to wait and explain how to confirm timely receipt.
 
-The major error determines the overall failure. The [proposed remediation](../../readiness.md) reflects how much of the existing work can be retained. The corrected draft below still needs review.
+The major error determines the overall failure. The [proposed remediation](../../readiness.md) reflects how much of the existing work can be retained. The corrected draft below requires human review before delivery.
 
 ## Suggested replacement email
 

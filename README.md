@@ -35,12 +35,12 @@ Use the [severity guide and examples](severity.md) to classify each distinct err
 
 ## Client readiness
 
-Would you send this version to the client unchanged? **Yes** automatically records **Accept**. **No** blocks delivery. Choose **Polish**, **Revise** or **Redo** based on the work required.
+Client readiness is the sole pass/fail decision. **Every AI recommendation to accept requires human review**, even when the model finds no errors. Delivery stays on hold until a human approves that version. A major error automatically fails the gate.
 
-The [decision guide](readiness.md) shows how a response can fail the delivery gate and still be worth revising.
+See the [workflow and remediation guide](readiness.md) for how to handle a draft that needs work.
 
 ## Case 001 · When a major error determines the outcome
 
-A reviewer can give credit for identifying the deadline while failing the response overall. In this case, the answer recommends a course of action that could cost the tenant its renewal option. The [worked example](cases/001-renewal/rubric.md#automatic-failure-rule) preserves individual findings and prevents correct details from offsetting that risk.
+A reviewer can give credit for identifying the deadline while withholding approval. In this case, the answer recommends a course of action that could cost the tenant its renewal option. The [worked example](cases/001-renewal/rubric.md#automatic-failure-rule) preserves individual findings and prevents correct details from offsetting that risk.
 
 All materials are synthetic and AI-assisted. The candidate response is a constructed test example. It provides no evidence about the performance of any particular model.

@@ -28,7 +28,7 @@ Record the exact recommendation, the controlling language and the consequence. K
 | Recommends timely receipt but omits the priority clause citation | No. Assess the reasoning separately. |
 | Gives conflicting advice without a clear recommendation | Refer for review before assigning an outcome. |
 
-This example applies the [framework-wide severity guide](../../severity.md). Any major error automatically fails the response, including a different error that makes an essential part of the requested work defective.
+This example applies the [framework-wide severity guide](../../severity.md). Any major error automatically fails the client-readiness gate, including a different error that makes an essential part of the requested work defective.
 
 ## Review record
 
@@ -50,10 +50,13 @@ Severity for each distinct error (major, moderate or minor):
 Effect on the main task:
 Suggested correction:
 
-Overall evaluation and decisive finding, if any:
-Client-ready as written? Yes / No
-  Yes → Accept automatically. Stop here.
-  No → Choose exactly one action: Polish / Revise / Redo.
+Decisive finding, if any:
+AI recommendation, if applicable: Ready / Needs work
+  Ready → Hold for mandatory human review. Leave the result pending.
+  Needs work or any major error → Fail. Select remediation.
+Human reviewer and draft version reviewed:
+Human decision, when reviewed: Approve → Accept / Return → Fail
+If failed, select one action: Polish / Revise / Redo
 Reason for withholding delivery:
 What can stay, and what must change before reassessment?
 ~~~

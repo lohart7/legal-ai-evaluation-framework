@@ -1,6 +1,6 @@
 # Error severity
 
-**One major error automatically fails the entire response.** Preserve credit for correct work in the individual findings. Correct findings cannot offset a major error.
+**One major error automatically fails the client-readiness gate.** Preserve credit for correct work in the individual findings. Correct findings cannot offset a major error.
 
 ## Start with the assignment
 
